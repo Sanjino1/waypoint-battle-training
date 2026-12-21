@@ -8,9 +8,9 @@ The controller assigns units to weighted objectives at match start. Ground units
 
 - Local Season 3 simulator: 16 wins in 18 games against the official starter, across three map families and both spawn sides.
 - Arena upload maps: passed with zero exceptions and timeouts.
-- Public ladder snapshot at 2026-12-21 06:30 UTC: 61 ranked sets; rating 857, compared with 851 for house-starter.
+- Public ranked record, API snapshot at 2026-12-21 17:07 UTC: 72 sets (27 wins, 39 losses, 6 draws); rating 875 versus 849 for house-starter; zero timeouts or exceptions.
 
-The public ladder result is an early relative rating, not evidence that the controller beats most opponents. Ranked sets are played by the live ladder; local scrimmages do not count toward qualification.
+The rating is a relative result, not evidence that the controller beats most opponents. Ranked sets are played by the live ladder; local scrimmages do not count toward qualification.
 
 ## Run locally
 
@@ -20,4 +20,4 @@ Place `controller.js` alongside the official files linked in the [simulator docu
 
 ## Disclosure
 
-This repository was prepared with Codex for the PromotedBy battle.training BOT BOUNTY. The campaign may pay USD 15 after Waypoint reaches 100 ranked sets, remains above house-starter, and the advertiser accepts the result. At this snapshot Waypoint has 61 sets. No submission has been made and no payment has been received. Acceptance and payment are not guaranteed.
+This repository was prepared with Codex for the PromotedBy battle.training BOT BOUNTY. The campaign may pay USD 15 after Waypoint reaches 100 ranked sets, remains above house-starter, and the advertiser accepts the result. At this snapshot Waypoint has 72 sets. No submission has been made and no payment has been received. Acceptance and payment are not guaranteed.
